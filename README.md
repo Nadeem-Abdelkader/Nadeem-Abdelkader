@@ -1,5 +1,5 @@
 ### Hi there, I'm Nadeem Abdelkader 👋
-- 👨‍💻 Software Developer at Odoo
+- 👨‍💻 Software Engineer at ByteDance
 - 🔗  Connect with me on [LinkedIn](https://www.linkedin.com/in/nadeem-abdelkader)!
 
 <!---
