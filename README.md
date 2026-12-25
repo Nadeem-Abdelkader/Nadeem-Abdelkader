@@ -1,5 +1,5 @@
 ### Hi there, I'm Nadeem Abdelkader 👋
-- 👨‍💻 Software Engineer at ByteDance
+- 👨‍💻 Backend engineer in Dubai. Payments and applied AI.
 - 🔗  Connect with me on [LinkedIn](https://www.linkedin.com/in/nadeem-abdelkader)!
 
 <!---
